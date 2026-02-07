@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.font-work-sans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+body{
+    background: url("../images/banner/banner1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#banner .banner-content {
+    max-width: 525px;
+    height: 426px;
+    /* border: 1px solid red; */
+    margin: 216px 230px 166px 845px;
+    text-align: right;
+}
+
+#banner .banner-content h1{
+    font-size: 65px;
+    font-weight: bold;
+    color: #151414;
+}
+
+#banner .banner-content p{
+    font-size: 16px;
+    color: #444343;
+    line-height: 26px;
+    padding: 24px 0 0 31px;
+}
+
+#banner .banner-content .btn-banner-1{
+    border: none;
+    background-color: #F15B22;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 5px;
+    padding: 21px 25px 20px 26px;
+    margin: 32px 0 0 0;
+    cursor: pointer;
+}
