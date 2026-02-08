@@ -11,8 +11,8 @@
 
 body{
     background: url("../images/banner/banner1.png");
-    background-size: cover;
     background-repeat: no-repeat;
+    background-size: contain;
 }
 
 #banner .banner-content {
@@ -46,4 +46,196 @@ body{
     padding: 21px 25px 20px 26px;
     margin: 32px 0 0 0;
     cursor: pointer;
+}
+
+#service{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#service .service-imge img{
+    margin: 131px 87px 0 206px;
+    vertical-align: middle;
+    max-width: 569px;
+    max-height: 723.3px;
+}
+
+#service .service-content{
+    margin: 370px 322px 84.4px 0;
+    max-width: 416px;
+}
+
+#service .service-content h1{
+    font-size: 40px;
+    font-weight: bold;
+    color: #151414;
+    max-width: 288px;
+}
+
+#service .service-content p{
+    font-size: 16px;
+    color: #444343;
+    line-height: 26px;
+    padding-top: 24px;
+    width: 416px;
+    max-height: 104px;
+}
+
+#service .service-content ul{
+    padding-top: 32px;
+}
+
+#service .service-content ul li{
+    list-style: none;
+}
+
+#service .service-content ul li .tick{
+    color: #16D887;
+}
+
+#plans h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    color: #151414;
+    padding-top: 130px;
+}
+
+#plans .plans-card{
+    display: flex;
+    gap: 86px;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+#plans .plans-card .card {
+    align-items: center;
+    text-align: center;
+}
+
+#plans .plans-card .card h2{
+    color: #151414;
+    font-size: 30px;
+    font-weight: bold;
+    padding-top: 24px;
+}
+
+#plans .plans-card .card p{
+    color: #737272;
+    font-size: 25px;
+    font-weight: 500;
+    padding-top: 16px;
+}
+
+#bottom-banner {
+    background: url("../images/gradient2.png"), url("../images/watch.png");
+    background-repeat: no-repeat;
+    background-size: 72%;
+    background-position: center;
+    padding: 200px;
+}
+
+#bottom-banner .bottom-banner-content h1{
+    color: #FFFFFF;
+    max-width: 459px;
+    font-size: 40px;
+    font-weight: bold;
+    text-align: left;
+    margin-left: 64px;
+    margin-top: -59px;
+}
+
+#bottom-banner .bottom-banner-content .btn-bottom-banner{
+    border: none;
+    background-color: #FFFFFF;
+    color: #F15B22;
+    padding: 21px 36px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 64px;
+    margin-top: 24px;
+    cursor: pointer;
+}
+
+footer{
+    background-color: #151414;
+}
+
+#footer-section{
+    display: flex;
+    gap: 331px;
+    justify-content: center;
+    padding: 130px 230px;
+}
+
+#footer-section .footer-content{
+    max-width: 485px;
+}
+
+#footer-section .footer-content h1{
+    color: #F8F8F8;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+#footer-section .footer-content p{
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 26px;
+    padding-top: 16px;
+}
+
+#footer-section .footer-content .email{
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 26px;
+    padding-top: 24px;
+}
+
+#footer-section .footer-content .phone{
+    color: #FFFFFF;
+    font-size: 16px;
+    line-height: 26px;
+    padding-top: 16px;
+}
+
+#footer-section .footer-content .icons img{
+    padding-right: 17px;
+    padding-top: 32px;
+    cursor: pointer;
+}
+
+#footer-section .footer-contact h3{
+    color: #FFFFFF;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+#footer-section .footer-contact .email-input{
+    border: 1px solid #FFFFFF;
+    border-radius: 8px;
+    color: #F3F3F3;
+    margin-top: 31px;
+    padding: 21px;
+    background-color: #151414;
+    width: 325px;
+}
+
+#footer-section .footer-contact .btn-footer{
+    border: none;
+    background-color: #FFFFFF;
+    color: #F15B22;
+    border-radius: 8px;
+    padding: 20px 36.2px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+#footer-section .footer-contact .btn-footer .inter {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
 }
